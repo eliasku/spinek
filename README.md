@@ -42,7 +42,7 @@ See the complete examples for asset loading, animation updates, rendering and re
 
 ## Run the examples
 
-Requires Node.js `^22.22.2 || ^24.15.0 || >=26.0.0` and pnpm 12.23.0. Vite+ is pinned to 1.7.0. In the repository directory:
+Requires Node.js `^22.22.2 || ^24.15.0 || >=26.0.0` and pnpm 12.23.0. The Vite+ version is pinned in `package.json`. In the repository directory:
 
 ```sh
 pnpm install --frozen-lockfile
