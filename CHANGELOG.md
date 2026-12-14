@@ -2,6 +2,8 @@
 
 ## 0.1.2
 
+- Run the TypeScript release script with the project's `vpx`.
+
 - Use pnpm for development and trusted publishing.
 
 ## 0.1.1
